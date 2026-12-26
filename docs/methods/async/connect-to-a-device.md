@@ -22,11 +22,11 @@ One of the first steps you need to carry to leverage the API is to connect to on
 
 Make sure the Companion App is running! If no device can be found, please have a look at the [troubleshooting section](../../troubleshooting.md).
 
-Below you can find a link to the full code example and the API referece for the returned Device object.
+Below you can find a link to the full code example and the API reference for the returned Device object.
 
 ## Device Information & Automatic Status Updates
 
-Once connected, the [`Device`][pupil_labs.realtime_api.device.Device] object, alows you to retrieve [`Status`][pupil_labs.realtime_api.models.Status] updates by calling [`get_status`][pupil_labs.realtime_api.device.Device.get_status].
+Once connected, the [`Device`][pupil_labs.realtime_api.device.Device] object allows you to retrieve [`Status`][pupil_labs.realtime_api.models.Status] updates by calling [`get_status`][pupil_labs.realtime_api.device.Device.get_status].
 
 This [`Status`][pupil_labs.realtime_api.models.Status] represents the full Companion's Device state, including sub-classes representing:
 
