@@ -38,7 +38,7 @@ If no device can be found, please refer to the [troubleshooting section](../../t
 
 Make sure the Companion App is running! If no device can be found, please have a look at the [troubleshooting section](../../troubleshooting.md).
 
-Below you can find a link to the full code example and the API referece for the returned Device object.
+Below you can find a link to the full code example and the API reference for the returned Device object.
 
 ## Device Information & Automatic Status Updates
 
